@@ -1,0 +1,38 @@
+[
+  {
+    "id": "a1",
+    "title": "Apple expands machine learning team for News and Books",
+    "body": "Apple announced an expansion of its machine learning group in Cupertino, focusing on Apple News and Apple Books. Tim Cook highlighted curation, privacy, and search ranking improvements.",
+    "published": "2026-06-03T14:00:00Z"
+  },
+  {
+    "id": "a2",
+    "title": "Apple grows ML group behind News and Books apps",
+    "body": "In Cupertino, Apple has expanded the machine learning team working on the News and Books applications. CEO Tim Cook emphasized expert curation, user privacy, and better search.",
+    "published": "2026-06-03T15:30:00Z"
+  },
+  {
+    "id": "a3",
+    "title": "Federal Reserve holds interest rates steady",
+    "body": "The Federal Reserve kept its benchmark interest rate unchanged on Wednesday, citing cooling inflation. Chair Jerome Powell said the committee would remain data dependent.",
+    "published": "2026-06-02T18:00:00Z"
+  },
+  {
+    "id": "a4",
+    "title": "Nvidia stock climbs on strong data center demand",
+    "body": "Shares of Nvidia rose after the chipmaker reported robust demand for its data center GPUs. Analysts pointed to continued AI infrastructure spending across cloud providers.",
+    "published": "2026-06-01T12:15:00Z"
+  },
+  {
+    "id": "a5",
+    "title": "Tim Cook touts Apple News curation and privacy push",
+    "body": "Apple chief executive Tim Cook spoke about the company's investment in News and Books, stressing human curation alongside machine learning and a strong stance on user privacy.",
+    "published": "2026-06-03T16:45:00Z"
+  },
+  {
+    "id": "a6",
+    "title": "Nvidia stock climbs on strong data center demand",
+    "body": "Shares of Nvidia rose after the chipmaker reported robust demand for its data center GPUs. Analysts pointed to continued AI infrastructure spending across major cloud providers.",
+    "published": "2026-06-01T13:00:00Z"
+  }
+]
